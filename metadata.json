@@ -1,0 +1,6 @@
+{
+  "name": "FreelanceShield",
+  "description": "Secure workspace whitelisting network tunnels and payment protection for freelance contractors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
